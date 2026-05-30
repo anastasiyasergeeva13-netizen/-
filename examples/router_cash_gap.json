@@ -1,0 +1,7 @@
+{
+  "model": {"avp": 3000, "n": 3, "cogs_per_sale": 0, "cogs_first": 6000},
+  "channels": [
+    {"name": "direct", "users": 900, "cpu": 10, "c1": 0.0222}
+  ],
+  "fixed_costs": 0
+}

@@ -1,0 +1,8 @@
+{
+  "model": {"avp": 5000, "n": 1.2, "cogs_per_sale": 3500},
+  "channels": [
+    {"name": "paid", "users": 100000, "cpu": 13, "c1": 0.0055},
+    {"name": "organic", "users": 60000, "cpu": 0.5, "c1": 0.02}
+  ],
+  "fixed_costs": 0
+}

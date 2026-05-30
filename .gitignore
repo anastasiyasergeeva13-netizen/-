@@ -1,0 +1,6 @@
+src/.coverage
+src/.pytest_cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+.coverage
